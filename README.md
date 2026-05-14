@@ -30,10 +30,14 @@ and utilizes parsing algorithms and the Luhn Algorithm to extract and validate s
 
 - The project assumes that the passbook is scanned perfectly in the frame. 
 - Any deviations from this could lead to incorrect results.
+- Document Format: It is assumed that the Passbook contains labels such as SBI Passbook have scanned this.
+     - Name:, Account No:, 
+     - IFSC: followed by their respective values on the same or immediate subsequent lines.
+- Card Formats: Assumes Credit/Debit cards
 
 #### What was skipped and why
 
-- The account number detection was not working properly. Therefore, it was skipped.
+- The account number detection was not working properly. As the format of after colon is not consistent. Therefore, it was skipped.
 
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
